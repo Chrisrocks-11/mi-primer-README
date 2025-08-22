@@ -1,13 +1,13 @@
 # NetGuard Pro
 
-> Una breve y potente descripción de lo que es NetGuard Pro y el principal problema que resuelve.
+> NetGuard Pro es una solución de ciberseguridad integral diseñada para [mencionar el objetivo principal, ej: proteger infraestructuras de red complejas contra amenazas modernas]. Este README proporciona toda la información necesaria para instalar, configurar y contribuir al proyecto.
+
 
 <!-- Opcional: Añadir badges o escudos visuales aquí (ej. versión, estado de la compilación, licencia) -->
 <!-- ![Licencia](https://img.shields.io/badge/license-MIT-blue.svg ) -->
 
 ---
 
-NetGuard Pro es una solución de ciberseguridad integral diseñada para [mencionar el objetivo principal, ej: proteger infraestructuras de red complejas contra amenazas modernas]. Este README proporciona toda la información necesaria para instalar, configurar y contribuir al proyecto.
 
 ## 📖 Tabla de Contenidos
 
@@ -43,7 +43,8 @@ Enumera las funcionalidades más importantes de NetGuard Pro.
 
 Muestra el producto en acción. [8] Puede ser un GIF animado, capturas de pantalla o un enlace a un video corto. Esto ayuda a los usuarios a visualizar cómo pueden aplicar NetGuard Pro en su trabajo.
 
-`[Aquí iría un GIF o una imagen de NetGuard Pro en funcionamiento]`
+<img width="166" height="296" alt="image" src="https://github.com/user-attachments/assets/f28ac03c-b4b2-408f-8424-410b1d003fc3" />
+
 
 ## 📋 Requisitos Previos
 
